@@ -1,0 +1,4 @@
+datasets>=2.14.0    # 加载Hugging Face数据集
+Pillow>=10.0.0      # 处理图像
+pycocotools>=2.0.7  # 解析COCO格式标注
+numpy>=1.24.0       # 数值计算
